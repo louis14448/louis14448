@@ -16,7 +16,7 @@ DevOps & backend engineer based in Santiago, Chile. I build monitoring, alerting
 | [gno-validator-tools](https://github.com/samouraiworld/gno-validator-tools) | Infrastructure-as-code toolkit to deploy and operate validator and sentry nodes. |
 | [validator-diagnostics](https://github.com/samouraiworld/validator-diagnostics) | Fire-drill portal: validators prove operator ownership and upload diagnostic archives for automated checks. |
 
-I also contribute to [gnoverse/community-scripts](https://github.com/gnoverse/community-scripts).
+Upstream, I contribute to [gnolang/gno](https://github.com/gnolang/gno/pulls?q=author%3Alouis14448) — chain-halt and upgrade tooling for validators (post-halt handoff, release artifacts in halt proposals, upgrade replay with gnosupervisor) — and to [gnoverse/community-scripts](https://github.com/gnoverse/community-scripts).
 
 #### 🌮 Own projects
 
